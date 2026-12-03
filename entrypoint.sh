@@ -1,6 +1,7 @@
 #!/bin/sh
-
-set -x
+echo "********* ENV ********"
+env
+echo "*****************"
 
 if [ -n "${GOOGLE_CREDS+set}" ];  then
     echo $GOOGLE_CREDS > $GOOGLE_APPLICATION_CREDENTIALS
