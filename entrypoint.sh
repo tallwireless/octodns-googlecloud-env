@@ -17,14 +17,20 @@ else
 fi
 
 if [ -n "${OCTODNS_DOIT+set}"]; then
+    CMD_DOIT=""
+else
     CMD_DOIT="--doit"
 fi
 
 if [ -n "${OCTODNS_FORCE+set}"]; then
+    CMD_FORCE=""
+else
     CMD_FORCE="--force"
 fi
 
 if [ -n "${OCTODNS_ZONE+set}" ]; then
+    CMD_ZONE=""
+else
     CMD_ZONE=$OCTODNS_ZONE
 fi
 
